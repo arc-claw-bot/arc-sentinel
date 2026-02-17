@@ -1,0 +1,17 @@
+# Configuration files (keep examples)
+sentinel.conf
+
+# Reports directory (too noisy for git)
+reports/*.json
+reports/*.log
+
+# Temp files
+*.tmp
+*.temp
+.DS_Store
+
+# Secrets and credentials
+*.key
+*.pem
+*.token
+credential-tracker-actual.json

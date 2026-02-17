@@ -1,0 +1,17 @@
+# Arc Sentinel Configuration
+# Copy to sentinel.conf and customize
+
+# Space-separated domains to check SSL certificates
+DOMAINS="example.com api.example.com"
+
+# GitHub username for security audits
+GITHUB_USER="your-github-username"
+
+# Space-separated list of expected repo names (others trigger warnings)
+KNOWN_REPOS="my-repo another-repo"
+
+# Email to check in HaveIBeenPwned
+MONITOR_EMAIL="you@example.com"
+
+# HIBP API key (optional, $3.50/mo at https://haveibeenpwned.com/API/Key)
+HIBP_API_KEY=""
